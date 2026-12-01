@@ -24,7 +24,9 @@ The films of interest are: *But I’m a Cheerleader* (1999) where Megan is pushe
 
 *Tangerine* (2015), a film where trans sex workers Sin-Dee and Alexandra search for Sin-Dee’s cheating partner while illuminating their own relationship with the city.
 
-And *Velvet Goldmine* (1998) where reporter Arthur Stuart investigates bisexual pop singer Brian Slade’s past while examining his own queer past and what the figure meant to him.
+And *Velvet Goldmine* (1998) where reporter Arthur Stuart investigates {% include note.html type="note" text="bisexual pop singer Brian Slade’s" note="It's unbelievable how much this feels like a slur" %} past while examining his own queer past and what the figure meant to him.
+
+
 
 ### But I’m a Cheerleader
 
