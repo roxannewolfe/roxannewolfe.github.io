@@ -17,8 +17,7 @@ content/
 │   ├── events.yml     Events and screening listings
 │   ├── navigation.yml Top navigation labels and destinations
 │   └── site.yml       Journal name, description and footer credit
-├── images/            Homepage background and photo of the week
-└── legacy/            Archived early test page (not part of the journal)
+└── images/            Homepage backgrounds, photos and other illustrations
 ```
 
 ## Publishing a publication
