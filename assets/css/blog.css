@@ -231,23 +231,43 @@
   min-height: 8rem;
 }
 
-/* A scene keeps its illustration aligned to the start of the related passage. */
+/* Match each illustration's display height to its accompanying passage. */
 .blog-entry--slice-of-life .blog-entry-expanded .slice-scene {
-  display: flow-root;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+  gap: 1.25rem;
+  align-items: stretch;
   margin: 1.25rem 0;
 }
 
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left {
+  grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+}
+
 .blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure {
-  float: right;
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
   box-sizing: border-box;
-  width: min(38%, 18rem);
-  margin: 0 0 0.85rem 1.25rem;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
   text-align: center;
 }
 
 .blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left > figure {
-  float: left;
-  margin: 0 1.25rem 0.85rem 0;
+  grid-column: 1;
+}
+
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > p {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left > p {
+  grid-column: 2;
 }
 
 .blog-entry--slice-of-life .blog-entry-expanded figure img {
@@ -259,6 +279,16 @@
   object-fit: contain;
 }
 
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure img {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: calc(100% - 2.8rem);
+  max-height: none;
+  object-fit: contain;
+  object-position: center top;
+}
+
 .blog-entry--slice-of-life .blog-entry-expanded figure figcaption {
   margin-top: 0.4rem;
   font-size: 0.85rem;
@@ -266,15 +296,15 @@
   opacity: 0.85;
 }
 
-.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > p {
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
   margin-top: 0;
 }
 
-.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > p:last-child {
-  margin-bottom: 0;
-}
-
-/* Figures outside a scene remain centred, instead of drifting past later text. */
+/* Unpaired figures retain their own natural height. */
 .blog-entry--slice-of-life .blog-entry-expanded > figure {
   box-sizing: border-box;
   width: min(100%, 20rem);
@@ -283,11 +313,29 @@
 }
 
 @media (max-width: 700px) {
+  .blog-entry--slice-of-life .blog-entry-expanded .slice-scene,
+  .blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
   .blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure,
   .blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left > figure {
-    float: none;
     width: min(100%, 20rem);
-    margin: 0 auto 1rem;
+    margin: 0 auto;
+  }
+
+  .blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure img {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: 22rem;
+  }
+
+  .blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure figcaption {
+    position: static;
+    margin-top: 0.4rem;
   }
 }
 
