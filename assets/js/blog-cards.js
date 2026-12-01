@@ -61,6 +61,49 @@
     link.addEventListener('click', (event) => event.stopPropagation());
   });
 
+  // Enhance Slice of Life figures without changing their Markdown format.
+  // A normal image remains visible if JavaScript or <dialog> is unavailable.
+  const photos = [...document.querySelectorAll('.blog-entry--slice-of-life .blog-entry-expanded figure > img')];
+  if (photos.length && typeof HTMLDialogElement !== 'undefined') {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'slice-photo-dialog';
+    dialog.setAttribute('aria-label', 'Full photograph');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'slice-photo-dialog-close';
+    close.textContent = 'Close photo ×';
+    const full = document.createElement('img');
+    const caption = document.createElement('figcaption');
+    const frame = document.createElement('figure');
+    frame.append(full, caption);
+    dialog.append(close, frame);
+    document.body.append(dialog);
+
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+
+    photos.forEach((photo) => {
+      const figure = photo.parentElement;
+      const figcaption = figure.querySelector('figcaption');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'slice-photo-trigger';
+      button.setAttribute('aria-label', 'Enlarge photo: ' + (photo.alt || 'Photograph'));
+      photo.replaceWith(button);
+      button.append(photo);
+      button.addEventListener('click', () => {
+        full.src = photo.currentSrc || photo.src;
+        full.alt = photo.alt;
+        caption.textContent = figcaption ? figcaption.textContent : '';
+        caption.hidden = !caption.textContent.trim();
+        dialog.showModal();
+        close.focus();
+      });
+    });
+  }
+
   applyFilter();
   openFromHash();
   window.addEventListener('hashchange', openFromHash);

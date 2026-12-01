@@ -43,7 +43,7 @@ A short update about my day, or something I wanted to remember.
 
 ## Slice of Life photos alongside text
 
-For longer Slice of Life entries, use an optional `slice-scene` section to keep a captioned image beside the passage it illustrates. Put the figure **before** its paragraph inside the section, so it starts at the top of that passage; the text wraps beside it. Use `slice-scene--left` to put a photo on the left, otherwise it sits on the right. Each section clears its own image, preventing later photos from drifting into unrelated paragraphs. On narrow screens, the photo stacks above its paragraph.
+For longer Slice of Life entries, use an optional `slice-scene` section to keep a captioned image beside the passage it illustrates. Put the figure **before** its paragraph inside the section, so it starts at the top of that passage; the text wraps beside it. Use `slice-scene--left` to put a photo on the left, otherwise it sits on the right. Each section clears its own image, preventing later photos from drifting into unrelated paragraphs. Photos use a consistent landscape crop in the Blog, with a clickable enlargement showing the full uncropped original and its caption (Escape or the Close button dismisses it). On narrow screens, the photo stacks above its paragraph.
 
 ```html
 <section class="slice-scene">
