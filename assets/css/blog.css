@@ -196,6 +196,25 @@
 
 .blog-entry--blog {
   border-left: 0.32rem solid rgb(135, 135, 135);
+  padding: 0.9rem 1.35rem 1rem;
+}
+
+.blog-entry--blog .blog-entry-date {
+  margin: 0 0 0.35rem;
+  opacity: 0.75;
+}
+
+.blog-entry--blog .blog-entry-body > :first-child {
+  margin-top: 0;
+}
+
+.blog-entry--blog .blog-entry-body > :last-child {
+  margin-bottom: 0;
+}
+
+.blog-entry--blog .blog-entry-body img {
+  max-width: 100%;
+  height: auto;
 }
 
 .blog-entry--discourse .blog-entry-summary,

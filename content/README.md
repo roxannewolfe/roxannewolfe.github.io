@@ -27,7 +27,19 @@ Create a Markdown file in `_publications/`. Copy a nearby file to retain the YAM
 
 ## Publishing a blog entry
 
-Create a Markdown file in `_blog/`. Include `date`, `title`, `preview`, and `kind: blog` or `kind: slice-of-life` in the front matter. The Blog page automatically orders it with publication companion notes; you do not need to update an index.
+Create a Markdown file in `_blog/`. For a short grey note, use just `date` and `kind: blog` in its YAML front matter, then write the message as Markdown below the closing `---`. Grey notes show their complete body immediately, without a preview or expandable card. Longer `kind: slice-of-life` posts still support `title` and `preview` and open as expandable entries. The Blog orders both kinds automatically with publication companion notes; you do not need to update an index.
+
+Example of a standard grey blog note:
+
+```markdown
+---
+date: 2026-12-02
+kind: blog
+---
+
+A short update about my day, or something I wanted to remember.
+```
+
 
 ## Updating the homepage
 

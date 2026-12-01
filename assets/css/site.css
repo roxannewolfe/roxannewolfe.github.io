@@ -396,7 +396,7 @@ mark.annotation-highlight {
   transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
 }
 
-.blog-entry:not([open]):hover {
+details.blog-entry:not([open]):hover {
   transform: translateY(-2px) scale(1.008);
   border-color: rgba(255, 255, 255, 0.85);
   box-shadow: 0 0.45rem 1.2rem rgba(0, 0, 0, 0.18);

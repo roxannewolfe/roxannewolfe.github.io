@@ -94,6 +94,12 @@ background_data: blog
         </details>
       {% else %}
         {% assign blog_kind = entry.kind | default: 'blog' %}
+        {% if blog_kind == 'blog' %}
+        <article class="blog-entry blog-entry--blog" id="blog-{{ entry.date | date: '%Y-%m-%d' }}-{{ forloop.index }}" data-blog-type="blog" data-blog-month="{{ entry_month }}">
+          <p class="blog-entry-date"><time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: "%d %B %Y" }}</time></p>
+          <div class="blog-entry-body">{{ entry.content }}</div>
+        </article>
+        {% else %}
         <details class="blog-entry blog-entry--{{ blog_kind }}" id="blog-{{ entry.date | date: '%Y-%m-%d' }}-{{ forloop.index }}" data-blog-type="{{ blog_kind }}" data-blog-month="{{ entry_month }}">
           <summary class="blog-entry-summary">
             <span class="blog-entry-summary-inner">
@@ -111,6 +117,7 @@ background_data: blog
             {% endif %}
           </div>
         </details>
+        {% endif %}
       {% endif %}
     {% endfor %}
   </div>
