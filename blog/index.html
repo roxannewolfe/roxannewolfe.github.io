@@ -23,7 +23,9 @@ background_data: blog
     </div>
   </header>
 
-  {% assign publication_notes = site.publications | where_exp: "item", "item.blog_note or item.type == 'literary'" %}
+  {% assign publication_notes = site.publications | where_exp: "item", "item.blog_note" %}
+  {% assign literary_notes = site.publications | where: "type", "literary" %}
+  {% assign publication_notes = publication_notes | concat: literary_notes | uniq %}
   {% assign blog_entries = site.blog | concat: publication_notes | sort: "date" | reverse %}
 
   <aside class="blog-dates findme" aria-label="Find blog entries">
