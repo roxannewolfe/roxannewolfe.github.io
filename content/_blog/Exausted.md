@@ -13,7 +13,7 @@ Got some grades back, I got 70% for my final cultural studies essay. I might pos
        alt="A long tall tree, with two small bushes aside its length">
   <figcaption>A little bushy in my opinion...</figcaption>
 </figure>
-<p>Went to this band in queenstown with my family, Juna. My family was deadnaming me constantly but the band was just absolutely incredible. Literally insane, they were SO GOOD!!! I spoke to the bassist afterwards and they might have convinced me to study music in wellington.
+<p>Went to this band in queenstown with my family, Juna. My family was deadnaming me constantly but the band was just absolutely incredible. Literally insane, they were SO GOOD!!! I spoke to the bassist afterwards and they might have convinced me to study music in wellington. Also saw my American roommate in Queenstown walking out of the exact same bar we were in, it was a crazy coincidence! I unfortunately wasn't glammed up coz I'd lost a whole lot of my makeup hiding in an air vent in mums car; had to fish it out when we got back and I finally found it! 
 Here's a silly tree I saw afterwards walking back through a retirement village.</p>
 </section>
 
@@ -42,8 +42,10 @@ Here's a silly tree I saw afterwards walking back through a retirement village.<
   <figcaption>Looks like a backrooms level. Y'all have permission to add it to the wiki!</figcaption>
 </figure>
 <p>Picked up a servo pie and vape at the night n day in the octogon. It was the first time I ever bought a vape and ironically first asked if they had anything nic free then asked for berry flavour. The guy gave me mint! xD I threw the vape out the next week, no nicotine for me!
-I also found this crazy awesome alleyway which was just so brutalist I had to eat my pie there, the weather was horrific but it was such a cool spot!</p>
+I also found this crazy awesome alleyway which was just so brutalist I had to eat my pie there, the weather was horrific but it was such a cool spot! Then headed out and drove home in the rain back home. Then stayed the night before heading right back to Dunedin!</p>
 </section>
+
+There is some sad news, but I'm going to gloss over it because I don't want this to be a depressing post. I hit a cat on the way home from Dunedin the second time and she died in my car as I was rushing her to the 24hr vet clinic. I cried so hard I almost lost my voice the following day. She was a beautiful little black cat, and I genuinely don't know how to get through this. Poor beautiful baby. I was going to Dunedin to take mum's car to the shop, so stopped off to pick up a Non-nicotine vape from the vape store. But lost my drivers license and searched frantically for it for like an hour, then after finding it I bought a vape which had a part missing, to which the guy accused me of stealing, which became a massive arguement that didn't really resolve nicely. But while in Dunedin, I did write a cool rap song while at the record shop and bought some rap EPs. But overall I didn't recommend the trip. I don't want to end on a sour note, but I'm not sure how else to finish this. Life is complicated.
 
 Anyway, that about gets you caught up. I'll post an update in a couple days about how the start of work is going. I'm just not in a great place I think between getting deadnamed constantly and exaused by constant demands to improve. But some things are looking up. I'm getting better at makeup, I have an IPL machine now, and most of all I have a bass! IT'S SO COOL!!!!! I'll post a photo of her at some point! 
 
