@@ -113,6 +113,10 @@
   background: rgb(213, 126, 58);
 }
 
+.findme-type--literary span {
+  background: rgb(57, 111, 211);
+}
+
 .findme-type--slice-of-life span {
   background: rgb(92, 150, 76);
 }
@@ -182,6 +186,10 @@
   border-left: 0.5rem solid rgb(213, 126, 58);
 }
 
+.blog-entry--literary {
+  border-left: 0.5rem solid rgb(57, 111, 211);
+}
+
 .blog-entry--slice-of-life {
   border-left: 0.5rem solid rgb(92, 150, 76);
 }
@@ -191,7 +199,8 @@
 }
 
 .blog-entry--discourse .blog-entry-summary,
-.blog-entry--cultural .blog-entry-summary {
+.blog-entry--cultural .blog-entry-summary,
+.blog-entry--literary .blog-entry-summary {
   min-height: 12rem;
 }
 
@@ -280,6 +289,7 @@
 
   .blog-entry--discourse .blog-entry-summary,
   .blog-entry--cultural .blog-entry-summary,
+  .blog-entry--literary .blog-entry-summary,
   .blog-entry--slice-of-life .blog-entry-summary,
   .blog-entry--blog .blog-entry-summary {
     min-height: 0;

@@ -32,6 +32,7 @@ background_data: blog
     <div class="findme-types" aria-label="Filter blog entries by type">
       <button type="button" class="findme-type findme-type--discourse" data-blog-filter="discourse" aria-pressed="false" aria-label="Show discourse only" title="Discourse"><span aria-hidden="true"></span></button>
       <button type="button" class="findme-type findme-type--cultural" data-blog-filter="cultural" aria-pressed="false" aria-label="Show cultural commentary only" title="Cultural"><span aria-hidden="true"></span></button>
+      <button type="button" class="findme-type findme-type--literary" data-blog-filter="literary" aria-pressed="false" aria-label="Show literary publication discussions only" title="Literary"><span aria-hidden="true"></span></button>
       <button type="button" class="findme-type findme-type--slice-of-life" data-blog-filter="slice-of-life" aria-pressed="false" aria-label="Show slice of life only" title="Slice of Life"><span aria-hidden="true"></span></button>
       <button type="button" class="findme-type findme-type--blog" data-blog-filter="blog" aria-pressed="false" aria-label="Show standard blog notes only" title="Blog"><span aria-hidden="true"></span></button>
     </div>
@@ -65,6 +66,8 @@ background_data: blog
                 <span class="blog-entry-kind">DISCOURSE</span>
               {% elsif entry.type == 'cultural' %}
                 <span class="blog-entry-kind">CULTURAL</span>
+              {% elsif entry.type == 'literary' %}
+                <span class="blog-entry-kind">LITERARY</span>
               {% else %}
                 <span class="blog-entry-kind">PUBLICATION</span>
               {% endif %}

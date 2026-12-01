@@ -23,6 +23,10 @@
   color: rgb(213, 126, 58);
 }
 
+.archive-title-prefix--literary {
+  color: rgb(57, 111, 211);
+}
+
 .archive-intro p {
   max-width: 42rem;
   margin: 0.7rem auto 0;
@@ -92,6 +96,10 @@
   background: rgba(213, 126, 58, 0.72);
 }
 
+.archive-filter--literary {
+  background: rgba(57, 111, 211, 0.72);
+}
+
 .archive-filter--other {
   background: rgba(72, 121, 178, 0.62);
 }
@@ -136,12 +144,20 @@
   border-left-color: rgb(213, 126, 58);
 }
 
+#publication-archive .publication-card[data-type="literary"] {
+  border-left-color: rgb(57, 111, 211);
+}
+
 #publication-archive .publication-card[data-type="discourse"] .publication-type {
   color: rgb(167, 125, 232);
 }
 
 #publication-archive .publication-card[data-type="cultural"] .publication-type {
   color: rgb(239, 155, 73);
+}
+
+#publication-archive .publication-card[data-type="literary"] .publication-type {
+  color: rgb(82, 145, 239);
 }
 
 @media (max-width: 760px) {

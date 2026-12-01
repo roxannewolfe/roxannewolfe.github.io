@@ -35,6 +35,14 @@
       return;
     }
 
+    if (activeType === 'literary') {
+      titlePrefix.hidden = false;
+      titlePrefix.textContent = 'Literary';
+      titlePrefix.classList.add('archive-title-prefix--literary');
+      description.textContent = description.dataset.descriptionLiterary;
+      return;
+    }
+
     description.textContent = description.dataset.descriptionAll;
   }
 
@@ -46,7 +54,7 @@
       const cardTopics = (card.dataset.topics || '').split(',').filter(Boolean);
       const typeMatches = activeType === 'all'
         || (activeType === 'other'
-          ? cardType !== 'discourse' && cardType !== 'cultural'
+          ? !['discourse', 'cultural', 'literary'].includes(cardType)
           : cardType === activeType);
       const topicMatches = !activeTopic || cardTopics.includes(activeTopic);
       const show = typeMatches && topicMatches;

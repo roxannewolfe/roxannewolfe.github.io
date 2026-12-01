@@ -13,7 +13,8 @@ background_data: archive
     <p id="archive-description"
        data-description-all="{{ site.data.archive.descriptions.all | escape }}"
        data-description-discourse="{{ site.data.archive.descriptions.discourse | escape }}"
-       data-description-cultural="{{ site.data.archive.descriptions.cultural | escape }}">
+       data-description-cultural="{{ site.data.archive.descriptions.cultural | escape }}"
+       data-description-literary="{{ site.data.archive.descriptions.literary | escape }}">
       {{ site.data.archive.descriptions.all }}
     </p>
   </header>
@@ -25,6 +26,7 @@ background_data: archive
         <button type="button" class="archive-filter archive-filter--all" data-filter-type="all">All</button>
         <button type="button" class="archive-filter archive-filter--discourse" data-filter-type="discourse">Discourse</button>
         <button type="button" class="archive-filter archive-filter--cultural" data-filter-type="cultural">Cultural</button>
+        <button type="button" class="archive-filter archive-filter--literary" data-filter-type="literary">Literary</button>
         <button type="button" class="archive-filter archive-filter--other" data-filter-type="other">Other</button>
       </div>
     </section>
