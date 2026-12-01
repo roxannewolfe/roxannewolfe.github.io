@@ -23,7 +23,7 @@ content/
 
 ## Publishing a publication
 
-Create a Markdown file in `_publications/`. Copy a nearby file to retain the YAML front matter. The `type` field is `discourse`, `cultural`, or `literary` (blue, for poetry, lyrics, and original creative writing); `topics` become archive keyword filters. The `author_note` appears on the article, and an optional `blog_note` automatically produces a companion discussion in the Blog. **The publication URL uses the filename**, so avoid renaming published files unless you intend to change their URLs.
+Create a Markdown file in `_publications/`. Copy a nearby file to retain the YAML front matter. The `type` field is `discourse`, `cultural`, or `literary` (blue, for poetry, lyrics, and original creative writing); `topics` become archive keyword filters. The `author_note` appears on the article. For Discourse and Cultural works, an optional `blog_note` automatically produces a companion discussion in the Blog. Literary works always appear in the Blog, using `blog_note` when supplied or the `summary` (then `author_note`) as a fallback. All publication files must end in `.md` for Jekyll to render them. **The publication URL uses the filename**, so avoid renaming published files unless you intend to change their URLs.
 
 ## Publishing a blog entry
 

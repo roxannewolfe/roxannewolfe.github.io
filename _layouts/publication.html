@@ -24,7 +24,7 @@ layout: default
     <aside class="author-note author-note--{{ page.type | default: 'publication' }}" aria-label="Author's note">
       <p class="author-note-label">Author's note</p>
       <blockquote>“{{ page.author_note }}”</blockquote>
-      {% if page.blog_note %}
+      {% if page.blog_note or page.type == 'literary' %}
         <p class="companion-note-link"><a href="{{ '/blog/' | relative_url }}#blog-publication-{{ page.slug }}">Read the companion blog discussion</a></p>
       {% endif %}
     </aside>
@@ -32,7 +32,7 @@ layout: default
     <aside class="author-note author-note--{{ page.type | default: 'publication' }}" aria-label="Author's note">
       <p class="author-note-label">Author's note</p>
       <blockquote>“{{ page.summary }}”</blockquote>
-      {% if page.blog_note %}
+      {% if page.blog_note or page.type == 'literary' %}
         <p class="companion-note-link"><a href="{{ '/blog/' | relative_url }}#blog-publication-{{ page.slug }}">Read the companion blog discussion</a></p>
       {% endif %}
     </aside>

@@ -23,7 +23,7 @@ background_data: blog
     </div>
   </header>
 
-  {% assign publication_notes = site.publications | where_exp: "item", "item.blog_note" %}
+  {% assign publication_notes = site.publications | where_exp: "item", "item.blog_note or item.type == 'literary'" %}
   {% assign blog_entries = site.blog | concat: publication_notes | sort: "date" | reverse %}
 
   <aside class="blog-dates findme" aria-label="Find blog entries">
@@ -56,7 +56,7 @@ background_data: blog
   <div class="blog-stream">
     {% for entry in blog_entries %}
       {% assign entry_month = entry.date | date: '%Y-%m' %}
-      {% if entry.blog_note %}
+      {% if entry.blog_note or entry.type == 'literary' %}
         <details class="blog-entry blog-entry--publication-note blog-entry--{{ entry.type | default: 'publication' }}" id="blog-publication-{{ entry.slug }}" data-blog-type="{{ entry.type | default: 'publication' }}" data-blog-month="{{ entry_month }}">
           <summary class="blog-entry-summary">
             <span class="blog-entry-summary-inner">
@@ -80,7 +80,13 @@ background_data: blog
             </span>
           </summary>
           <div class="blog-entry-expanded">
-            {{ entry.blog_note | markdownify }}
+            {% if entry.blog_note %}
+              {{ entry.blog_note | markdownify }}
+            {% elsif entry.summary %}
+              {{ entry.summary | markdownify }}
+            {% elsif entry.author_note %}
+              {{ entry.author_note | markdownify }}
+            {% endif %}
             <p class="blog-entry-read-link"><a href="{{ entry.url | relative_url }}">Read {{ entry.title }}</a></p>
           </div>
         </details>
