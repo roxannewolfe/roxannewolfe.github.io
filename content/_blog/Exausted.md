@@ -27,8 +27,8 @@ Going back further, I did the drive down to invercargill recently. Went along th
 Later in the trip down after packing up and having a yummy boiled hotdog and suprisingly bad scone (do not recommend the bakery in temuka thats on the street corner, black signage I think), I shaved in the car then got on the road, stopping before a bridge where I saw a train crossing the river! That was cool. I kept driving listening to a youtube video until I arrived to the top of a hill taking a break from driving. I rested for a moment before getting back on the road. But 2 seconds later, I drive past the dunediun sign! Was classic! So I stopped in dunediun and got this blurry photo in the octagon;
 
 <figure>
-  <img src="/content/images/Dunediun Blur.jpg"
-       alt="Blurry octagon in dunediun, bright blurry lights>
+  <img src="/content/images/Dunediun%20Blur.jpg"
+       alt="Blurry octagon in dunediun, bright blurry lights">
   <figcaption>A little blurry in my opinion...</figcaption>
 </figure>
 
@@ -37,7 +37,7 @@ I also found this crazy awesome alleyway which was just so brutalist I had to ea
 
 <figure>
   <img src="/content/images/Alleyway.jpg"
-       alt="Brutalist alleyway with graffiti and a parking lot access door at the end, covered.>
+       alt="Brutalist alleyway with graffiti and a parking lot access door at the end, covered.">
   <figcaption>Looks like a backrooms level. Y'all have permission to add it to the wiki!</figcaption>
 </figure>
 
