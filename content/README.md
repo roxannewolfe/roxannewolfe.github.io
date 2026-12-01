@@ -41,6 +41,22 @@ A short update about my day, or something I wanted to remember.
 ```
 
 
+## Slice of Life photos alongside text
+
+For longer Slice of Life entries, use an optional `slice-scene` section to keep a captioned image beside the passage it illustrates. Put the figure **before** its paragraph inside the section, so it starts at the top of that passage; the text wraps beside it. Use `slice-scene--left` to put a photo on the left, otherwise it sits on the right. Each section clears its own image, preventing later photos from drifting into unrelated paragraphs. On narrow screens, the photo stacks above its paragraph.
+
+```html
+<section class="slice-scene">
+  <figure>
+    <img src="/content/images/example.jpg" alt="Description of image">
+    <figcaption>A caption for this image.</figcaption>
+  </figure>
+  <p>Write the paragraph relating to the picture here.</p>
+</section>
+```
+
+For the next photo, write `<section class="slice-scene slice-scene--left">` instead. Ordinary photographs can still be added without a scene using `<figure>` as before; those will be centred rather than wrapped.
+
 ## Updating the homepage
 
 Change `_data/state.yml` for the pinned editorial. Change `_data/home.yml` for the homepage heading, description, section links, and photo appearance. Replace files in `images/` using the same filenames, or change the image paths in `home.yml`. Light/dark visual treatments and scrolling remain in the separate code files.

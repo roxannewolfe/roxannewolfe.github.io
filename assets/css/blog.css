@@ -231,25 +231,23 @@
   min-height: 8rem;
 }
 
-/* Let Slice of Life photographs sit beside the prose rather than fill the card. */
-.blog-entry--slice-of-life .blog-entry-expanded::after {
-  content: "";
-  display: block;
-  clear: both;
+/* A scene keeps its illustration aligned to the start of the related passage. */
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene {
+  display: flow-root;
+  margin: 1.25rem 0;
 }
 
-.blog-entry--slice-of-life .blog-entry-expanded figure {
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure {
   float: right;
-  clear: both;
   box-sizing: border-box;
   width: min(38%, 18rem);
-  margin: 0.35rem 0 1.15rem 1.35rem;
+  margin: 0 0 0.85rem 1.25rem;
   text-align: center;
 }
 
-.blog-entry--slice-of-life .blog-entry-expanded figure:nth-of-type(even) {
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left > figure {
   float: left;
-  margin: 0.35rem 1.35rem 1.15rem 0;
+  margin: 0 1.25rem 0.85rem 0;
 }
 
 .blog-entry--slice-of-life .blog-entry-expanded figure img {
@@ -268,13 +266,28 @@
   opacity: 0.85;
 }
 
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > p {
+  margin-top: 0;
+}
+
+.blog-entry--slice-of-life .blog-entry-expanded .slice-scene > p:last-child {
+  margin-bottom: 0;
+}
+
+/* Figures outside a scene remain centred, instead of drifting past later text. */
+.blog-entry--slice-of-life .blog-entry-expanded > figure {
+  box-sizing: border-box;
+  width: min(100%, 20rem);
+  margin: 1.15rem auto;
+  text-align: center;
+}
+
 @media (max-width: 700px) {
-  .blog-entry--slice-of-life .blog-entry-expanded figure,
-  .blog-entry--slice-of-life .blog-entry-expanded figure:nth-of-type(even) {
+  .blog-entry--slice-of-life .blog-entry-expanded .slice-scene > figure,
+  .blog-entry--slice-of-life .blog-entry-expanded .slice-scene--left > figure {
     float: none;
-    clear: none;
     width: min(100%, 20rem);
-    margin: 1.15rem auto;
+    margin: 0 auto 1rem;
   }
 }
 

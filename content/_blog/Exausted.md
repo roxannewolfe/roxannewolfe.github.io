@@ -7,39 +7,43 @@ preview: "Definition: Very very tired"
 I'm so tired, its been one day working at this law firm and I'm already in so much pain with my back and stomach.
 Got some grades back, I got 70% for my final cultural studies essay. I might post it here, it was very interesting. Quite proud of it. Anyway, it's sleep time now because I'm trying to shift my sleep forwards to allign with the expectations of work. It's going okay so far, melatonin is a magical marvelous substance. All in all, excited to go make some money to put towards a future Wellington trip maybe? Time will tell
 
-Went to this band in queenstown with my family, Juna. My family was deadnaming me constantly but the band was just absolutely incredible. Literally insane, they were SO GOOD!!! I spoke to the bassist afterwards and they might have convinced me to study music in wellington.
-Here's a silly tree I saw afterwards walking back through a retirement village.
-
+<section class="slice-scene">
 <figure>
   <img src="/content/images/Dicktree.jpg"
        alt="A long tall tree, with two small bushes aside its length">
   <figcaption>A little bushy in my opinion...</figcaption>
 </figure>
+<p>Went to this band in queenstown with my family, Juna. My family was deadnaming me constantly but the band was just absolutely incredible. Literally insane, they were SO GOOD!!! I spoke to the bassist afterwards and they might have convinced me to study music in wellington.
+Here's a silly tree I saw afterwards walking back through a retirement village.</p>
+</section>
 
-Going back further, I did the drive down to invercargill recently. Went along the east coast this time, visited a spot called Winchester Bridge to camp the night it was absolutely PERFECT! Very very quiet, not too many insects, and got nicely set up with my comfort tent, even managed a duvet too! Was super cozy =) I need to buy a duvet topper tho, those air matresses are quite hard to sleep on. Would be worth buying a pump too because I spent 30 minutes just blowing it up!
-
+<section class="slice-scene slice-scene--left">
 <figure>
   <img src="/content/images/Tent.jpg"
        alt="My Blue tent with duvet set up, blahaj on bed, very poorly focused and just general shoddy camera work by me.">
   <figcaption>My tent set up for the night</figcaption>
 </figure>
+<p>Going back further, I did the drive down to invercargill recently. Went along the east coast this time, visited a spot called Winchester Bridge to camp the night it was absolutely PERFECT! Very very quiet, not too many insects, and got nicely set up with my comfort tent, even managed a duvet too! Was super cozy =) I need to buy a duvet topper tho, those air matresses are quite hard to sleep on. Would be worth buying a pump too because I spent 30 minutes just blowing it up!</p>
+</section>
 
-Later in the trip down after packing up and having a yummy boiled hotdog and suprisingly bad scone (do not recommend the bakery in temuka thats on the street corner, black signage I think), I shaved in the car then got on the road, stopping before a bridge where I saw a train crossing the river! That was cool. I kept driving listening to a youtube video until I arrived to the top of a hill taking a break from driving. I rested for a moment before getting back on the road. But 2 seconds later, I drive past the dunediun sign! Was classic! So I stopped in dunediun and got this blurry photo in the octagon;
-
+<section class="slice-scene">
 <figure>
   <img src="/content/images/Dunediun%20Blur.jpg"
        alt="Blurry octagon in dunediun, bright blurry lights">
   <figcaption>A little blurry in my opinion...</figcaption>
 </figure>
+<p>Later in the trip down after packing up and having a yummy boiled hotdog and suprisingly bad scone (do not recommend the bakery in temuka thats on the street corner, black signage I think), I shaved in the car then got on the road, stopping before a bridge where I saw a train crossing the river! That was cool. I kept driving listening to a youtube video until I arrived to the top of a hill taking a break from driving. I rested for a moment before getting back on the road. But 2 seconds later, I drive past the dunediun sign! Was classic! So I stopped in dunediun and got this blurry photo in the octagon;</p>
+</section>
 
-Picked up a servo pie and vape at the night n day in the octogon. It was the first time I ever bought a vape and ironically first asked if they had anything nic free then asked for berry flavour. The guy gave me mint! xD I threw the vape out the next week, no nicotine for me!
-I also found this crazy awesome alleyway which was just so brutalist I had to eat my pie there, the weather was horrific but it was such a cool spot!
-
+<section class="slice-scene slice-scene--left">
 <figure>
   <img src="/content/images/Alleyway.jpg"
        alt="Brutalist alleyway with graffiti and a parking lot access door at the end, covered.">
   <figcaption>Looks like a backrooms level. Y'all have permission to add it to the wiki!</figcaption>
 </figure>
+<p>Picked up a servo pie and vape at the night n day in the octogon. It was the first time I ever bought a vape and ironically first asked if they had anything nic free then asked for berry flavour. The guy gave me mint! xD I threw the vape out the next week, no nicotine for me!
+I also found this crazy awesome alleyway which was just so brutalist I had to eat my pie there, the weather was horrific but it was such a cool spot!</p>
+</section>
 
 Anyway, that about gets you caught up. I'll post an update in a couple days about how the start of work is going. I'm just not in a great place I think between getting deadnamed constantly and exaused by constant demands to improve. But some things are looking up. I'm getting better at makeup, I have an IPL machine now, and most of all I have a bass! IT'S SO COOL!!!!! I'll post a photo of her at some point! 
 
