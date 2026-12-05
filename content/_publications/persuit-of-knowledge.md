@@ -8,12 +8,12 @@ topics:
   - philosophy
   - epistemology
   - existentialism
-  - artifical inteligence
+  - artificial intelligence
 author_note: >
   "Uhhh I'm really high rn gimme a minute"
 blog_note: >
   Pretend there is something here, I'm genuinely getting to it.
-summary: "Will we continue our persuit of knowledge in the face of our inadequacy in the race?"
+summary: "Will we continue our pursuit of knowledge in the face of our inadequacy in the race?"
 ---
 Is anyone else terrified that with the growing abilities of generative intelligence, we are slowly closing in on the end of our chapter as the meaning makers of the universe? That while the philosophy of AI and theory of mind are completely cut by fundamental disagreements and we don’t know for certain hwhether ai can create new ideas and thought or just repeat its training data unless it has some sort of seperate self experience and phenomena or any number of arguements; that fundamentally if it can, and it is POSSIBLE for it to be faster and better than us, then that is a massive existential terror for all of academia. 
 
