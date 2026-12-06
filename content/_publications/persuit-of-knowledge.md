@@ -12,7 +12,7 @@ topics:
 author_note: >
   As Artificial Intelligence proceeds to improve, breaking through problems previously thought to
   be centuries away from proof, I look towards the future concerned of a coming cliff where we
-  may face inadequacy of our persuit of knowledge in the face of **dire progress**. What is to happen
+  may face inadequacy of our persuit of knowledge in the face of dire progress. What is to happen
   of our intellectual futures, the purpose with which we scratch away deep into the night
   sacrificing precious sleep, precious lifetimes, to the persuit of knowledge? If we may put down
   the hatchets in the war against nihilism, and relieve our forces for the technological prowess of
