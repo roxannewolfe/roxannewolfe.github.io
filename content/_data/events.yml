@@ -1,0 +1,4 @@
+title: Events
+empty_message: "No events listed yet."
+# Add entries as: title, date (YYYY-MM-DD), description, location (optional), url (optional).
+items: []
